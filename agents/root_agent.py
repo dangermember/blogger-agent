@@ -1,14 +1,18 @@
-# ── Root Agent: Plan → Write ────────────────────────────────────────────────
+# Expose planner/writer as tools so the root agent can call them explicitly
 import datetime
 
-from google.adk import Agent, agent_tool
+from google.adk import Agent
+from google.adk.tools import agent_tool
+from .robust_blog_planner import robust_blog_planner
+from .robust_blog_writer import robust_blog_writer
 
-from agents import robust_blog_planner, robust_blog_writer
 from config import MODEL
+
 
 planner_tool = agent_tool.AgentTool(agent=robust_blog_planner)
 writer_tool = agent_tool.AgentTool(agent=robust_blog_writer)
 
+# ── Root Agent: Plan → Write ────────────────────────────────────────────────
 root_agent = Agent(
     name="Blogger",
     model=MODEL,
