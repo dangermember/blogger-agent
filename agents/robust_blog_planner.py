@@ -1,6 +1,7 @@
 from google.adk.agents import LoopAgent
 
-from agents import blog_planner, OutlineValidationChecker
+from .outline_validation import OutlineValidationChecker
+from .blog_planner import blog_planner
 
 robust_blog_planner = LoopAgent(
     name="RobustBlogPlanner",

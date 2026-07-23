@@ -1,6 +1,7 @@
 from google.adk.agents import LoopAgent
 
-from agents import blog_writer, BlogPostValidationChecker
+from .blog_writer import blog_writer
+from .blog_post_validation import BlogPostValidationChecker
 
 robust_blog_writer = LoopAgent(
     name="RobustBlogWriter",
