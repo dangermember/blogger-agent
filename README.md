@@ -195,8 +195,6 @@ Ensure your Google AI API key is valid and correctly configured in the `.env` fi
 ## References
 
 - [Build an AI Agent with Google ADK](https://github.com/smithakolan/awesome-ai-agents/tree/main/build-ai-agent-google-adk)
-- [Google ADK Documentation](https://ai.google.dev/adk)
-- [Google AI Studio](https://ai.google.dev/)
 
 ## License
 
